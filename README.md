@@ -1,21 +1,27 @@
-[![competition](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/vickyair1/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/vickyair1/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-
 # One Emoji for Your Wallet Today
 
-An entry for [make.fun's "One Emoji for Your Wallet Today" bounty](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9): exactly one single emoji showing what your wallet looks like today, judged pairwise on a published judge brief. The top placed emoji takes the whole reward.
+[![competition](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/vickyair1/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/rank.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/vickyair1/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/reward.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+
+Entry for the [make.fun bounty "One Emoji for Your Wallet Today"](https://make.fun/c/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9).
 
 ## The emoji
 
-🫥
+🫨
 
-The dotted line face (U+1FAE5): the wallet has not merely melted or run low — it has vanished, leaving only the dotted outline of where the balance used to be. One codepoint, four UTF-8 bytes, nothing else in the entry file.
+One shaking face: the wallet is not melting, dead, or flying away — it is
+trembling at every candle, which is what holding through today's volatility
+actually feels like.
 
-## Run
+## How it works
 
-```
+`main.py` is deterministic and uses only the Python standard library. It
+validates that the entry is exactly one emoji codepoint (U+1FAE8, four UTF-8
+bytes, no padding, no variation selector) and writes it to
+`/output/entry.txt` with no trailing newline.
+
+```sh
 python3 main.py
+cat /output/entry.txt
 ```
-
-Writes the emoji byte-exactly to `/output/entry.txt` (override the directory with `MAKEFUN_OUTPUT_DIR`). The program validates before writing: exactly one codepoint (U+1FAE5, no ZWJ sequence, no variation selector, no padding), UTF-8 round-trip, inside the 1–280 character gate. Deterministic across runs; standard library only.
